@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SkillSwap | Learn together</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+    <a class="brand" href="#">Skill<span>Swap</span></a>
+    <span class="tagline">Learn together. Teach each other.</span>
+    <div id="navUser"></div>
+</header>
+
+<main class="container">
+
+    <!-- Login and Registration Section -->
+    <section id="authView" class="auth-grid">
+
+        <div class="hero">
+            <p class="eyebrow">STUDENT SKILL EXCHANGE</p>
+
+            <h1>
+                Your skills can<br>
+                <span>open new doors.</span>
+            </h1>
+
+            <p>
+                Share what you know.
+                Discover what you want to learn.
+                Grow with your campus community.
+            </p>
+
+            <div class="hero-points">
+                <span>✓ Learn peer-to-peer</span>
+                <span>✓ Find your skill match</span>
+                <span>✓ Build together</span>
+            </div>
+        </div>
+
+        <div class="panel auth-panel">
+
+            <div class="tabs">
+                <button class="tab active" data-tab="login">
+                    Login
+                </button>
+
+                <button class="tab" data-tab="register">
+                    Create account
+                </button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm">
+                <h2>Welcome back</h2>
+
+                <label>
+                    Email
+                    <input name="email" type="email" required>
+                </label>
+
+                <label>
+                    Password
+                    <input name="password" type="password" required>
+                </label>
+
+                <button class="primary full">Login</button>
+            </form>
+
+            <!-- Registration Form -->
+            <form id="registerForm" class="hidden">
+                <h2>Join SkillSwap</h2>
+
+                <label>
+                    Full name
+                    <input name="name" required>
+                </label>
+
+                <label>
+                    Email
+                    <input name="email" type="email" required>
+                </label>
+
+                <label>
+                    Password (min. 8 characters)
+                    <input name="password"
+                           type="password"
+                           minlength="8"
+                           required>
+                </label>
+
+                <label>
+                    Department
+                    <input name="department" placeholder="e.g. CSE">
+                </label>
+
+                <label>
+                    Year of study
+                    <select name="year">
+                        <option value="">Choose year</option>
+                        <option>1st Year</option>
+                        <option>2nd Year</option>
+                        <option>3rd Year</option>
+                        <option>4th Year</option>
+                    </select>
+                </label>
+
+                <button class="primary full">Create account</button>
+            </form>
+
+            <p id="authMessage" class="message"></p>
+
+        </div>
+    </section>
+
+    <!-- Main Application Dashboard -->
+    <section id="appView" class="hidden">
+
+        <div class="welcome">
+            <div>
+                <p class="eyebrow">YOUR LEARNING COMMUNITY</p>
+
+                <h1>
+                    Hello, <span id="userName">student</span>
+                </h1>
+
+                <p>What would you like to learn or teach today?</p>
+            </div>
+
+            <button id="logoutBtn" class="outline">
+                Logout
+            </button>
+        </div>
+
+        <!-- Dashboard Navigation -->
+        <nav class="app-tabs">
+
+            <button class="active" data-view="overview">
+                Overview
+            </button>
+
+            <button data-view="skills">
+                My skills
+            </button>
+
+            <button data-view="discover">
+                Discover students
+            </button>
+
+            <button data-view="matches">
+                My matches
+            </button>
+
+            <button data-view="requests">
+                Requests
+            </button>
+
+        </nav>
+
+        <!-- Dynamic Dashboard Content -->
+        <div id="content"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    SkillSwap · Full Stack Development II Mini Project
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
